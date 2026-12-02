@@ -1,6 +1,9 @@
-ledger.json
 venv/
 __pycache__/
 *.pyc
 .env
 .DS_Store
+*.db
+coverage.xml
+test-results.xml
+.pytest_cache/

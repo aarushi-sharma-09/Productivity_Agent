@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-10-06T14:45:20.275230",
+  "commitments": [
+    {
+      "topic_key": "vendor_list",
+      "description": "Send updated vendor list",
+      "direction": "arjun_owes",
+      "counterparty": "Raghav Sethi",
+      "deadline_current": "2026-09-23T09:00:00",
+      "deadline_history": [
+        {
+          "stated": "tomorrow (Wednesday) morning",
+          "resolved": "2026-09-23T09:00:00",
+          "utterance_timestamp": "2026-09-22T18:30:00",
+          "source": "email#T1-4"
+        }
+      ],
+      "status": "open",
+      "ambiguous_owner": false,
+      "evidence": [
+        "email#T1-4"
+      ],
+      "confidence": "high",
+      "raw_candidate_count": 1,
+      "id": "C-001"
+    },
+    {
+      "topic_key": "q3_campaign_deck",
+      "description": "Review Q3 Campaign Deck draft",
+      "direction": "arjun_waiting_on",
+      "counterparty": "Arjun Malhotra",
+      "deadline_current": "2026-09-24T09:30:00",
+      "deadline_history": [
+        {
+          "stated": "9:30 AM Thursday",
+          "resolved": "2026-09-24T09:30:00",
+          "utterance_timestamp": "2026-09-23T10:20:00",
+          "source": "email#T2-4"
+        }
+      ],
+      "status": "open",
+      "ambiguous_owner": false,
+      "evidence": [
+        "email#T2-4"
+      ],
+      "confidence": "high",
+      "raw_candidate_count": 1,
+      "id": "C-002"
+    },
+    {
+      "topic_key": "meridian_call",
+      "description": "Confirm rescheduled call time",
+      "direction": "arjun_owes",
+      "counterparty": "Priya Nair",
+      "deadline_current": "2026-09-23T15:00:00",
+      "deadline_history": [
+        {
+          "stated": "today at 3 PM",
+          "resolved": "2026-09-23T15:00:00",
+          "utterance_timestamp": "2026-09-23T13:30:00",
+          "source": "email#T3-4"
+        }
+      ],
+      "status": "done",
+      "ambiguous_owner": false,
+      "evidence": [
+        "email#T3-4"
+      ],
+      "confidence": "high",
+      "raw_candidate_count": 1,
+      "id": "C-003"
+    },
+    {
+      "topic_key": "expense_variance_report",
+      "description": "Provide July expense variance report",
+      "direction": "arjun_waiting_on",
+      "counterparty": "Arjun Malhotra",
+      "deadline_current": "2026-09-23T18:00:00",
+      "deadline_history": [
+        {
+          "stated": "Wednesday evening",
+          "resolved": "2026-09-23T18:00:00",
+          "utterance_timestamp": "2026-09-23T18:00:00",
+          "source": "email#T4-4"
+        }
+      ],
+      "status": "done",
+      "ambiguous_owner": false,
+      "evidence": [
+        "email#T4-4"
+      ],
+      "confidence": "high",
+      "raw_candidate_count": 1,
+      "id": "C-004"
+    },
+    {
+      "topic_key": "mumbai_office_lease",
+      "description": "Sign Mumbai office lease renewal paperwork",
+      "direction": "fyi",
+      "counterparty": "All Staff",
+      "deadline_current": "2026-09-25T17:00:00",
+      "deadline_history": [
+        {
+          "stated": "Friday, 25 September",
+          "resolved": "2026-09-25T17:00:00",
+          "utterance_timestamp": "2026-09-24T16:00:00",
+          "source": "email#T5-4"
+        }
+      ],
+      "status": "ambiguous_owner",
+      "ambiguous_owner": true,
+      "evidence": [
+        "email#T5-4"
+      ],
+      "confidence": "high",
+      "raw_candidate_count": 1,
+      "id": "C-005"
+    }
+  ],
+  "calendar_events": [
+    {
+      "date": "2026-09-21",
+      "time": "09:00-09:35",
+      "event": "Leadership Sync",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-21",
+      "time": "14:00-14:30",
+      "event": "1:1 with Neha",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-21",
+      "time": "16:00-17:00",
+      "event": "Blocked",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "11:00-12:00",
+      "event": "Internal Budget Review",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-22",
+      "time": "15:00-15:30",
+      "event": "Blocked",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "15:00-15:30",
+      "event": "Call \u2014 Meridian Logistics",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-23",
+      "time": "18:00-18:15",
+      "event": "Blocked",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "09:00-10:00",
+      "event": "Board Prep Session",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-24",
+      "time": "16:00-17:00",
+      "event": "Hiring Panel \u2014 Sales Associate",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-25",
+      "time": "10:00-10:30",
+      "event": "Facilities Check-in",
+      "person": "Arjun Malhotra"
+    },
+    {
+      "date": "2026-09-25",
+      "time": "13:00-14:00",
+      "event": "Blocked",
+      "person": "Arjun Malhotra"
+    }
+  ]
+}
